@@ -1,43 +1,43 @@
 {
   "error": false,
-  "packages": 4747124,
-  "last": 148360971,
-  "latest": 148360971,
+  "packages": 4748475,
+  "last": 148430871,
+  "latest": 148430871,
   "runs": {
-    "total": 984,
+    "total": 985,
     "status": {
       "killed": 2,
-      "init": 980,
+      "init": 981,
       "cancelled": 1
     }
   },
   "repos": {
-    "unsets": 1771548,
-    "github": 2930446,
+    "unsets": 1771786,
+    "github": 2931556,
     "gitlab": 7278,
     "bitbucket": 1365,
-    "others": 36487
+    "others": 36490
   },
   "stats": {
-    "changes": 20570643,
-    "inserts": 4748400,
-    "updates": 13542193,
-    "deletes": 1998207,
-    "invalid": 281843,
+    "changes": 20587841,
+    "inserts": 4749751,
+    "updates": 13557806,
+    "deletes": 1998209,
+    "invalid": 282075,
     "ignored": 0,
-    "notFound": 3,
+    "notFound": 4,
     "notFoundExpired": 28036
   },
   "batch": {
     "status": "init",
-    "limit": 89072,
-    "since": 148271899,
-    "index": 148360971,
-    "until": 148360971,
-    "started": "2026-11-29T00:21:47.837Z",
-    "finished": "2026-11-29T00:26:58.419Z",
-    "took_ms": 310582,
-    "found": 18774
+    "limit": 69900,
+    "since": 148360971,
+    "index": 148430871,
+    "until": 148430871,
+    "started": "2026-11-29T12:10:10.315Z",
+    "finished": "2026-11-29T12:14:43.502Z",
+    "took_ms": 273187,
+    "found": 17198
   },
   "notFound": [
     [
@@ -65,6 +65,15 @@
           148198196
         ],
         "lastSeen": "2026-11-28T12:09:57.090Z"
+      }
+    ],
+    [
+      "@org-mlw-drill-gangs-lowes-clout-sides/pkg-mlw-drill-risus-poney-ofays-skulk",
+      {
+        "seqs": [
+          148363807
+        ],
+        "lastSeen": "2026-11-29T12:10:21.302Z"
       }
     ]
   ],
