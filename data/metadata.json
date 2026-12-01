@@ -1,43 +1,43 @@
 {
   "error": false,
-  "packages": 4752110,
-  "last": 148652834,
-  "latest": 148652834,
+  "packages": 4754217,
+  "last": 148811475,
+  "latest": 148811473,
   "runs": {
-    "total": 987,
+    "total": 988,
     "status": {
       "killed": 2,
-      "init": 983,
+      "init": 984,
       "cancelled": 1
     }
   },
   "repos": {
-    "unsets": 1772433,
-    "github": 2934528,
-    "gitlab": 7278,
+    "unsets": 1772822,
+    "github": 2936242,
+    "gitlab": 7277,
     "bitbucket": 1365,
-    "others": 36506
+    "others": 36511
   },
   "stats": {
-    "changes": 20635044,
-    "inserts": 4753389,
-    "updates": 13600435,
-    "deletes": 1998216,
-    "invalid": 283004,
+    "changes": 20666349,
+    "inserts": 4755496,
+    "updates": 13629277,
+    "deletes": 1998217,
+    "invalid": 283359,
     "ignored": 0,
     "notFound": 4,
     "notFoundExpired": 28036
   },
   "batch": {
     "status": "init",
-    "limit": 131951,
-    "since": 148520883,
-    "index": 148652834,
-    "until": 148652834,
-    "started": "2026-11-30T12:11:32.580Z",
-    "finished": "2026-11-30T12:21:59.247Z",
-    "took_ms": 626667,
-    "found": 26103
+    "limit": 158639,
+    "since": 148652834,
+    "index": 148811475,
+    "until": 148811473,
+    "started": "2026-12-01T00:28:04.626Z",
+    "finished": "2026-12-01T00:40:51.135Z",
+    "took_ms": 766509,
+    "found": 31305
   },
   "notFound": [
     [
