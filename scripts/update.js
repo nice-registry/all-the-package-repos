@@ -39,8 +39,16 @@ const files = {
   metadata: path.join(__dirname, '../data/metadata.json')
 }
 
-const packages = new Map(fs.existsSync(files.packages) ? Object.entries(require(files.packages)) : [])
-const metadata = fs.existsSync(files.metadata) ? require(files.metadata) : {}
+// Parse JSON data files safely, stripping keys that could pollute Object.prototype
+function readJsonSafe (file) {
+  return JSON.parse(fs.readFileSync(file, 'utf8'), (key, value) => {
+    if (key === '__proto__' || key === 'constructor' || key === 'prototype') return undefined
+    return value
+  })
+}
+
+const packages = new Map(fs.existsSync(files.packages) ? Object.entries(readJsonSafe(files.packages)) : [])
+const metadata = fs.existsSync(files.metadata) ? readJsonSafe(files.metadata) : {}
 for (const key of ['notFound', 'notFoundExpired']) {
   metadata[key] = new Map((metadata[key] || []).map(([name, entry]) => [
     name,
