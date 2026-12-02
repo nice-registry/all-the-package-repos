@@ -1,43 +1,43 @@
 {
   "error": false,
-  "packages": 4756168,
-  "last": 148951630,
-  "latest": 148951630,
+  "packages": 4758284,
+  "last": 149124835,
+  "latest": 149124835,
   "runs": {
-    "total": 989,
+    "total": 990,
     "status": {
       "killed": 2,
-      "init": 985,
+      "init": 986,
       "cancelled": 1
     }
   },
   "repos": {
-    "unsets": 1773281,
-    "github": 2937727,
-    "gitlab": 7277,
+    "unsets": 1773548,
+    "github": 2939543,
+    "gitlab": 7278,
     "bitbucket": 1365,
-    "others": 36518
+    "others": 36550
   },
   "stats": {
-    "changes": 20695000,
-    "inserts": 4757448,
-    "updates": 13655102,
-    "deletes": 1998221,
-    "invalid": 284229,
+    "changes": 20728730,
+    "inserts": 4759564,
+    "updates": 13686110,
+    "deletes": 1998224,
+    "invalid": 284832,
     "ignored": 0,
-    "notFound": 5,
+    "notFound": 6,
     "notFoundExpired": 28036
   },
   "batch": {
     "status": "init",
-    "limit": 140155,
-    "since": 148811475,
-    "index": 148951630,
-    "until": 148951630,
-    "started": "2026-12-01T12:15:12.499Z",
-    "finished": "2026-12-01T12:26:19.882Z",
-    "took_ms": 667383,
-    "found": 28651
+    "limit": 173205,
+    "since": 148951630,
+    "index": 149124835,
+    "until": 149124835,
+    "started": "2026-12-02T00:24:42.810Z",
+    "finished": "2026-12-02T00:37:52.085Z",
+    "took_ms": 789275,
+    "found": 33730
   },
   "notFound": [
     [
@@ -83,6 +83,15 @@
           148818134
         ],
         "lastSeen": "2026-12-01T12:15:41.261Z"
+      }
+    ],
+    [
+      "@org-mlw-hance-souls-glede-foggy/pkg-mlw-drier-lazed-mitts-wytes",
+      {
+        "seqs": [
+          149075028
+        ],
+        "lastSeen": "2026-12-02T00:32:28.829Z"
       }
     ]
   ],
