@@ -1,54 +1,45 @@
 {
   "error": false,
-  "packages": 4762812,
-  "last": 149428801,
-  "latest": 149428799,
+  "packages": 4764454,
+  "last": 149564066,
+  "latest": 149564062,
   "runs": {
-    "total": 992,
+    "total": 993,
     "status": {
       "killed": 2,
-      "init": 988,
+      "init": 989,
       "cancelled": 1
     }
   },
   "repos": {
-    "unsets": 1774374,
-    "github": 2943217,
-    "gitlab": 7279,
+    "unsets": 1774714,
+    "github": 2944512,
+    "gitlab": 7280,
     "bitbucket": 1366,
-    "others": 36576
+    "others": 36582
   },
   "stats": {
-    "changes": 20790629,
-    "inserts": 4764174,
-    "updates": 13741882,
-    "deletes": 1998513,
-    "invalid": 286060,
+    "changes": 20818630,
+    "inserts": 4765922,
+    "updates": 13767370,
+    "deletes": 1998716,
+    "invalid": 286622,
     "ignored": 0,
-    "notFound": 5,
-    "notFoundExpired": 28037
+    "notFound": 4,
+    "notFoundExpired": 28038
   },
   "batch": {
     "status": "init",
-    "limit": 163180,
-    "since": 149265619,
-    "index": 149428801,
-    "until": 149428799,
-    "started": "2026-12-03T00:27:12.327Z",
-    "finished": "2026-12-03T00:38:57.262Z",
-    "took_ms": 704935,
-    "found": 32409
+    "limit": 135261,
+    "since": 149428801,
+    "index": 149564066,
+    "until": 149564062,
+    "started": "2026-12-03T12:14:57.403Z",
+    "finished": "2026-12-03T12:28:50.443Z",
+    "took_ms": 833040,
+    "found": 28001
   },
   "notFound": [
-    [
-      "@org-mlw-beers-girly-anana-yukky/pkg-mlw-seric-moots-moons-dusks",
-      {
-        "seqs": [
-          147661328
-        ],
-        "lastSeen": "2026-11-26T12:12:17.268Z"
-      }
-    ],
     [
       "@org-mlw-drill-ictic-plica-dames-mudra/pkg-mlw-drill-plops-ryper-tarns-wands",
       {
@@ -252418,6 +252409,15 @@
           147307208
         ],
         "lastSeen": "2026-11-25T00:28:13.806Z"
+      }
+    ],
+    [
+      "@org-mlw-beers-girly-anana-yukky/pkg-mlw-seric-moots-moons-dusks",
+      {
+        "seqs": [
+          147661328
+        ],
+        "lastSeen": "2026-11-26T12:12:17.268Z"
       }
     ]
   ]
