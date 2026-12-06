@@ -11,17 +11,17 @@ This package weighs in at about 200 MB.
 <!-- stats -->
 Packages | Count | Percentage
 :------- | -----:| ----------:
-With repository | 3000634 | 62.86%
-Null repository | 1772870 | 37.14%
-**Total** | 4773504 | 100.00%
+With repository | 3001817 | 62.87%
+Null repository | 1773055 | 37.13%
+**Total** | 4774872 | 100.00%
 
 Providers | Count | Percentage
 :-------- | -----:| ----------:
-GitHub | 2955376 | 61.91%
+GitHub | 2956558 | 61.92%
 GitLab | 7282 | 0.15%
 Bitbucket | 1366 | 0.03%
-Others | 36610 | 0.77%
-**Total** | 3000634 | 62.86%
+Others | 36611 | 0.77%
+**Total** | 3001817 | 62.87%
 <!-- /stats -->
 
 ## Installation
