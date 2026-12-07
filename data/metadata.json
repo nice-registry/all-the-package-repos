@@ -1,54 +1,45 @@
 {
   "error": false,
-  "packages": 4774872,
-  "last": 150320182,
-  "latest": 150320182,
+  "packages": 4777184,
+  "last": 150425258,
+  "latest": 150425258,
   "runs": {
-    "total": 999,
+    "total": 1000,
     "status": {
       "killed": 2,
-      "init": 995,
+      "init": 996,
       "cancelled": 1
     }
   },
   "repos": {
-    "unsets": 1773055,
-    "github": 2956558,
-    "gitlab": 7282,
+    "unsets": 1773754,
+    "github": 2958174,
+    "gitlab": 7279,
     "bitbucket": 1366,
     "others": 36611
   },
   "stats": {
-    "changes": 20973690,
-    "inserts": 4777290,
-    "updates": 13907768,
-    "deletes": 2000143,
-    "invalid": 288489,
+    "changes": 20998456,
+    "inserts": 4779729,
+    "updates": 13929679,
+    "deletes": 2000324,
+    "invalid": 288724,
     "ignored": 0,
-    "notFound": 3,
-    "notFoundExpired": 28039
+    "notFound": 2,
+    "notFoundExpired": 28040
   },
   "batch": {
     "status": "init",
-    "limit": 76517,
-    "since": 150243665,
-    "index": 150320182,
-    "until": 150320182,
-    "started": "2026-12-06T12:10:07.184Z",
-    "finished": "2026-12-06T12:14:48.457Z",
-    "took_ms": 281273,
-    "found": 18004
+    "limit": 105076,
+    "since": 150320182,
+    "index": 150425258,
+    "until": 150425258,
+    "started": "2026-12-07T00:21:33.895Z",
+    "finished": "2026-12-07T00:27:51.920Z",
+    "took_ms": 378025,
+    "found": 24766
   },
   "notFound": [
-    [
-      "@org-mlw-drill-gangs-lowes-clout-sides/pkg-mlw-drill-risus-poney-ofays-skulk",
-      {
-        "seqs": [
-          148363807
-        ],
-        "lastSeen": "2026-11-29T12:10:21.302Z"
-      }
-    ],
     [
       "@org-mlw-drill-techy-sepoy-galls-scoop/pkg-mlw-drill-unwed-stump-reech-skull",
       {
@@ -252418,6 +252409,15 @@
           148198196
         ],
         "lastSeen": "2026-11-28T12:09:57.090Z"
+      }
+    ],
+    [
+      "@org-mlw-drill-gangs-lowes-clout-sides/pkg-mlw-drill-risus-poney-ofays-skulk",
+      {
+        "seqs": [
+          148363807
+        ],
+        "lastSeen": "2026-11-29T12:10:21.302Z"
       }
     ]
   ]
