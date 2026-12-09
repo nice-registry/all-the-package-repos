@@ -1,54 +1,45 @@
 {
   "error": false,
-  "packages": 4784671,
-  "last": 150887376,
-  "latest": 150887376,
+  "packages": 4787356,
+  "last": 151048718,
+  "latest": 151048718,
   "runs": {
-    "total": 1003,
+    "total": 1004,
     "status": {
       "killed": 2,
-      "init": 999,
+      "init": 1000,
       "cancelled": 1
     }
   },
   "repos": {
-    "unsets": 1774624,
-    "github": 2964749,
-    "gitlab": 7289,
+    "unsets": 1774867,
+    "github": 2967170,
+    "gitlab": 7293,
     "bitbucket": 1365,
-    "others": 36644
+    "others": 36661
   },
   "stats": {
-    "changes": 21092679,
-    "inserts": 4787462,
-    "updates": 14013854,
-    "deletes": 2000930,
-    "invalid": 290433,
+    "changes": 21126589,
+    "inserts": 4790374,
+    "updates": 14044049,
+    "deletes": 2001186,
+    "invalid": 290980,
     "ignored": 0,
-    "notFound": 2,
-    "notFoundExpired": 28040
+    "notFound": 1,
+    "notFoundExpired": 28041
   },
   "batch": {
     "status": "init",
-    "limit": 151890,
-    "since": 150735486,
-    "index": 150887376,
-    "until": 150887376,
-    "started": "2026-12-08T12:11:09.589Z",
-    "finished": "2026-12-08T12:21:35.840Z",
-    "took_ms": 626251,
-    "found": 31577
+    "limit": 161342,
+    "since": 150887376,
+    "index": 151048718,
+    "until": 151048718,
+    "started": "2026-12-09T00:19:27.073Z",
+    "finished": "2026-12-09T00:33:00.012Z",
+    "took_ms": 812939,
+    "found": 33910
   },
   "notFound": [
-    [
-      "@org-mlw-drill-techy-sepoy-galls-scoop/pkg-mlw-drill-unwed-stump-reech-skull",
-      {
-        "seqs": [
-          148818134
-        ],
-        "lastSeen": "2026-12-01T12:15:41.261Z"
-      }
-    ],
     [
       "@org-mlw-hance-souls-glede-foggy/pkg-mlw-drier-lazed-mitts-wytes",
       {
@@ -252418,6 +252409,15 @@
           148363807
         ],
         "lastSeen": "2026-11-29T12:10:21.302Z"
+      }
+    ],
+    [
+      "@org-mlw-drill-techy-sepoy-galls-scoop/pkg-mlw-drill-unwed-stump-reech-skull",
+      {
+        "seqs": [
+          148818134
+        ],
+        "lastSeen": "2026-12-01T12:15:41.261Z"
       }
     ]
   ]
