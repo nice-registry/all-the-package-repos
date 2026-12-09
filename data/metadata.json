@@ -1,55 +1,45 @@
 {
   "error": false,
-  "packages": 4787356,
-  "last": 151048718,
-  "latest": 151048718,
+  "packages": 4789800,
+  "last": 151186995,
+  "latest": 151186995,
   "runs": {
-    "total": 1004,
+    "total": 1005,
     "status": {
       "killed": 2,
-      "init": 1000,
+      "init": 1001,
       "cancelled": 1
     }
   },
   "repos": {
-    "unsets": 1774867,
-    "github": 2967170,
-    "gitlab": 7293,
+    "unsets": 1775287,
+    "github": 2969180,
+    "gitlab": 7292,
     "bitbucket": 1365,
-    "others": 36661
+    "others": 36676
   },
   "stats": {
-    "changes": 21126589,
-    "inserts": 4790374,
-    "updates": 14044049,
-    "deletes": 2001186,
-    "invalid": 290980,
+    "changes": 21157136,
+    "inserts": 4792959,
+    "updates": 14071202,
+    "deletes": 2001417,
+    "invalid": 291558,
     "ignored": 0,
-    "notFound": 1,
-    "notFoundExpired": 28041
+    "notFound": 0,
+    "notFoundExpired": 28042
   },
   "batch": {
     "status": "init",
-    "limit": 161342,
-    "since": 150887376,
-    "index": 151048718,
-    "until": 151048718,
-    "started": "2026-12-09T00:19:27.073Z",
-    "finished": "2026-12-09T00:33:00.012Z",
-    "took_ms": 812939,
-    "found": 33910
+    "limit": 138277,
+    "since": 151048718,
+    "index": 151186995,
+    "until": 151186995,
+    "started": "2026-12-09T12:12:55.513Z",
+    "finished": "2026-12-09T12:22:49.383Z",
+    "took_ms": 593870,
+    "found": 30547
   },
-  "notFound": [
-    [
-      "@org-mlw-hance-souls-glede-foggy/pkg-mlw-drier-lazed-mitts-wytes",
-      {
-        "seqs": [
-          149075028
-        ],
-        "lastSeen": "2026-12-02T00:32:28.829Z"
-      }
-    ]
-  ],
+  "notFound": [],
   "notFoundExpired": [
     [
       "@dsr-user-dormy-noops-grout-firns/dsr-package-public-dormy-noops-grout-firns",
@@ -252418,6 +252408,15 @@
           148818134
         ],
         "lastSeen": "2026-12-01T12:15:41.261Z"
+      }
+    ],
+    [
+      "@org-mlw-hance-souls-glede-foggy/pkg-mlw-drier-lazed-mitts-wytes",
+      {
+        "seqs": [
+          149075028
+        ],
+        "lastSeen": "2026-12-02T00:32:28.829Z"
       }
     ]
   ]
