@@ -1,45 +1,55 @@
 {
   "error": false,
-  "packages": 4791748,
-  "last": 151350870,
-  "latest": 151350870,
+  "packages": 4793479,
+  "last": 151485554,
+  "latest": 151485552,
   "runs": {
-    "total": 1006,
+    "total": 1007,
     "status": {
       "killed": 2,
-      "init": 1002,
+      "init": 1003,
       "cancelled": 1
     }
   },
   "repos": {
-    "unsets": 1775720,
-    "github": 2970688,
-    "gitlab": 7295,
+    "unsets": 1776123,
+    "github": 2972013,
+    "gitlab": 7294,
     "bitbucket": 1365,
-    "others": 36680
+    "others": 36684
   },
   "stats": {
-    "changes": 21191452,
-    "inserts": 4795003,
-    "updates": 14102883,
-    "deletes": 2001541,
-    "invalid": 292025,
+    "changes": 21221576,
+    "inserts": 4796885,
+    "updates": 14130216,
+    "deletes": 2001807,
+    "invalid": 292668,
     "ignored": 0,
-    "notFound": 0,
+    "notFound": 1,
     "notFoundExpired": 28042
   },
   "batch": {
     "status": "init",
-    "limit": 163875,
-    "since": 151186995,
-    "index": 151350870,
-    "until": 151350870,
-    "started": "2026-12-10T00:21:30.449Z",
-    "finished": "2026-12-10T00:35:40.887Z",
-    "took_ms": 850438,
-    "found": 34316
+    "limit": 134682,
+    "since": 151350870,
+    "index": 151485554,
+    "until": 151485552,
+    "started": "2026-12-10T12:13:15.774Z",
+    "finished": "2026-12-10T12:24:15.383Z",
+    "took_ms": 659609,
+    "found": 30124
   },
-  "notFound": [],
+  "notFound": [
+    [
+      "@pcloudy-ai/mobilewright-driver",
+      {
+        "seqs": [
+          151484087
+        ],
+        "lastSeen": "2026-12-10T12:23:58.964Z"
+      }
+    ]
+  ],
   "notFoundExpired": [
     [
       "@dsr-user-dormy-noops-grout-firns/dsr-package-public-dormy-noops-grout-firns",
