@@ -1,45 +1,55 @@
 {
   "error": false,
-  "packages": 4866437,
-  "last": 156140165,
-  "latest": 156140165,
+  "packages": 4868878,
+  "last": 156285753,
+  "latest": 156285751,
   "runs": {
-    "total": 1043,
+    "total": 1044,
     "status": {
       "killed": 2,
-      "init": 1039,
+      "init": 1040,
       "cancelled": 1
     }
   },
   "repos": {
-    "unsets": 1788333,
-    "github": 3032401,
-    "gitlab": 7292,
+    "unsets": 1788464,
+    "github": 3034710,
+    "gitlab": 7293,
     "bitbucket": 1364,
     "others": 37047
   },
   "stats": {
-    "changes": 22260698,
-    "inserts": 4874489,
-    "updates": 15070775,
-    "deletes": 2009356,
-    "invalid": 306078,
+    "changes": 22293904,
+    "inserts": 4877083,
+    "updates": 15100904,
+    "deletes": 2009540,
+    "invalid": 306377,
     "ignored": 0,
-    "notFound": 0,
+    "notFound": 1,
     "notFoundExpired": 28041
   },
   "batch": {
     "status": "init",
-    "limit": 128720,
-    "since": 156011445,
-    "index": 156140165,
-    "until": 156140165,
-    "started": "2026-12-28T12:10:24.111Z",
-    "finished": "2026-12-28T12:20:01.236Z",
-    "took_ms": 577125,
-    "found": 30638
+    "limit": 145586,
+    "since": 156140165,
+    "index": 156285753,
+    "until": 156285751,
+    "started": "2026-12-29T00:22:18.414Z",
+    "finished": "2026-12-29T00:30:48.092Z",
+    "took_ms": 509678,
+    "found": 33206
   },
-  "notFound": [],
+  "notFound": [
+    [
+      "@xyz-lab/acoop",
+      {
+        "seqs": [
+          156270759
+        ],
+        "lastSeen": "2026-12-29T00:29:36.571Z"
+      }
+    ]
+  ],
   "notFoundExpired": [
     [
       "@dsr-user-dormy-noops-grout-firns/dsr-package-public-dormy-noops-grout-firns",
