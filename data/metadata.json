@@ -1,43 +1,43 @@
 {
   "error": false,
-  "packages": 4879551,
-  "last": 156974927,
-  "latest": 156974927,
+  "packages": 4881548,
+  "last": 157086570,
+  "latest": 157086570,
   "runs": {
-    "total": 1049,
+    "total": 1050,
     "status": {
       "killed": 2,
-      "init": 1045,
+      "init": 1046,
       "cancelled": 1
     }
   },
   "repos": {
-    "unsets": 1790187,
-    "github": 3043606,
+    "unsets": 1790526,
+    "github": 3045260,
     "gitlab": 7292,
     "bitbucket": 1364,
-    "others": 37102
+    "others": 37106
   },
   "stats": {
-    "changes": 22458935,
-    "inserts": 4888626,
-    "updates": 15250930,
-    "deletes": 2010783,
-    "invalid": 308596,
+    "changes": 22485942,
+    "inserts": 4890684,
+    "updates": 15275481,
+    "deletes": 2010879,
+    "invalid": 308898,
     "ignored": 0,
     "notFound": 0,
-    "notFoundExpired": 28041
+    "notFoundExpired": 28040
   },
   "batch": {
     "status": "init",
-    "limit": 120778,
-    "since": 156854149,
-    "index": 156974927,
-    "until": 156974927,
-    "started": "2026-12-31T12:09:39.129Z",
-    "finished": "2026-12-31T12:19:16.922Z",
-    "took_ms": 577793,
-    "found": 30327
+    "limit": 111643,
+    "since": 156974927,
+    "index": 157086570,
+    "until": 157086570,
+    "started": "2027-01-01T00:19:59.166Z",
+    "finished": "2027-01-01T00:28:09.769Z",
+    "took_ms": 490603,
+    "found": 27007
   },
   "notFound": [],
   "notFoundExpired": [
@@ -15517,15 +15517,6 @@
       {
         "seqs": [
           10211486
-        ],
-        "lastSeen": "2026-10-21T15:06:00.414Z"
-      }
-    ],
-    [
-      "@warfog/crafter",
-      {
-        "seqs": [
-          10212160
         ],
         "lastSeen": "2026-10-21T15:06:00.414Z"
       }
